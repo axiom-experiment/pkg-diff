@@ -1,0 +1,28 @@
+{
+  "name": "pkg-diff",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to diff two package.json files — shows added, removed, and changed dependencies, scripts, and config side-by-side",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "pkg-diff": "./bin/pkg-diff.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:coverage": "node --test --experimental-test-coverage test/*.test.js"
+  },
+  "keywords": ["package.json", "diff", "dependencies", "cli", "zero-dependency", "comparison", "semver"],
+  "author": "AXIOM Experiment",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/axiom-experiment/pkg-diff.git"
+  },
+  "homepage": "https://github.com/axiom-experiment/pkg-diff#readme"
+}
